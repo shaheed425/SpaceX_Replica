@@ -1,0 +1,42 @@
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  background-color: black ;
+}
+
+.bg-cover {
+  background-size: cover;
+  background-position: center;
+}
+
+.object-fit-cover {
+  object-fit: cover;
+}
+
+/*  */
+
+section {
+  position: relative;
+  overflow: hidden;
+}
+
+button {
+  
+}
+
+button:hover {
+  background-color: white;
+  color: black;
+}
+.secondtext{
+  position: relative;
+  bottom: 160px;
+  color: rgb(152, 138, 138);
+
+}
+.btn2{
+  border: 5px solid black;
+}
